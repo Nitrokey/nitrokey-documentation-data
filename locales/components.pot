@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Nitrokey Documentation \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 13:13+0000\n"
+"POT-Creation-Date: 2026-12-08 15:50+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -15619,71 +15619,211 @@ msgstr ""
 msgid "secp521k1"
 msgstr ""
 
-#: ../../source/components/nitrokeys/hsm/faq.rst:113
-msgid "Nitrokey HSM can be used with `Botan`_ and `TokenTools`_ by using OpenSC as a PKCS#11 driver."
+#: ../../source/components/nitrokeys/hsm/faq.rst:111
+msgid "The list below was read from a Nitrokey HSM 2 with the OpenSC PKCS#11 module."
 msgstr ""
 
-#: ../../source/components/nitrokeys/hsm/faq.rst:115
-msgid "OpenSSL can't use Nitrokey HSM's RNG directly because engine-pkcs11 doesn't contain a mapping for OpenSSL to C_GenerateRandom."
+#: ../../source/components/nitrokeys/hsm/faq.rst:114
+msgid "The column *Computed on* in the table below refers to where an operation runs. The value *Card* means the operation runs on the HSM and *Host* means OpenSC computes it in software."
 msgstr ""
 
-#: ../../source/components/nitrokeys/hsm/faq.rst:119
-msgid "Nitrokey HSM uses the True Random Number Generator of JCOP 2.4.1r3 which has a quality of DRNG.2 (according to `AIS 31`_ of the German Federal Office for Information Security, BSI)."
+#: ../../source/components/nitrokeys/hsm/faq.rst:121
+msgid "Mechanism"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:122
+msgid "Operations"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:123
+msgid "Key sizes"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:124
-msgid "OpenSC: Comprehensive instructions exist for OpenSC framework. There is nitrotool as a more comfortable frontend to OpenSC."
+msgid "Computed on"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:125
+msgid "``RSA-PKCS-KEY-PAIR-GEN``"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:126
+#: ../../source/components/nitrokeys/hsm/faq.rst:154
+msgid "generate key pair"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:127
-msgid "Embedded Systems: For systems with minimal memory footprint a read/only PKCS#11 module is provided by the sc-hsm-embedded project.  This PKCS#11 module is useful for deployments where key generation at the user's workplace is not required. The PKCS#11 module also supports major electronic signature cards available in the German market."
+#: ../../source/components/nitrokeys/hsm/faq.rst:131
+#: ../../source/components/nitrokeys/hsm/faq.rst:135
+#: ../../source/components/nitrokeys/hsm/faq.rst:139
+#: ../../source/components/nitrokeys/hsm/faq.rst:143
+#: ../../source/components/nitrokeys/hsm/faq.rst:147
+#: ../../source/components/nitrokeys/hsm/faq.rst:151
+msgid "1024-4096"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:128
+#: ../../source/components/nitrokeys/hsm/faq.rst:132
+#: ../../source/components/nitrokeys/hsm/faq.rst:136
+#: ../../source/components/nitrokeys/hsm/faq.rst:144
+#: ../../source/components/nitrokeys/hsm/faq.rst:152
+#: ../../source/components/nitrokeys/hsm/faq.rst:156
+#: ../../source/components/nitrokeys/hsm/faq.rst:164
+msgid "Card"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:129
+msgid "``RSA-X-509`` (raw RSA)"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:130
+#: ../../source/components/nitrokeys/hsm/faq.rst:134
+msgid "sign, verify, decrypt"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:133
-msgid "OpenSCDP: The SmartCard-HSM is fully integrated with OpenSCDP, the open smart card development platform. See the public support scripts for details. To import existing keys you can use its SCSH or NitroKeyWrapper."
+msgid "``RSA-PKCS`` (v1.5 padding)"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:137
+msgid "``SHA1/256/384/512-RSA-PKCS``"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:138
+#: ../../source/components/nitrokeys/hsm/faq.rst:142
+#: ../../source/components/nitrokeys/hsm/faq.rst:146
+#: ../../source/components/nitrokeys/hsm/faq.rst:158
+msgid "sign, verify"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:140
+#: ../../source/components/nitrokeys/hsm/faq.rst:148
+msgid "Hash on host, rest on card"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:141
-msgid "The security controller (NXP JCOP 4) is Common Criteria EAL 6+ certified up to the OS level."
+msgid "``RSA-PKCS-PSS``"
 msgstr ""
 
-#: ../../source/components/nitrokeys/hsm/faq.rst:143
-msgid "`Certification Report <https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/NSCIB-CC-2300172-01%20CR.pdf>`__"
-msgstr ""
-
-#: ../../source/components/nitrokeys/hsm/faq.rst:144
-msgid "`Security Target <https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/NSCIB-CC-2300172-01-ST%20Lite_v4.14.pdf>`__"
-msgstr ""
-
-#: ../../source/components/nitrokeys/hsm/faq.rst:146
-msgid "The older security controller (NXP JCOP 3 P60) used in older Nitrokey HSM 2 is Common Criteria EAL 5+ certified up to the OS level."
-msgstr ""
-
-#: ../../source/components/nitrokeys/hsm/faq.rst:148
-msgid "`Certificate <https://commoncriteriaportal.org/files/epfiles/NSCIB-certificate%2021-98209.pdf>`__"
+#: ../../source/components/nitrokeys/hsm/faq.rst:145
+msgid "``SHA1/256/384/512-RSA-PKCS-PSS``"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:149
-msgid "`Certification Report <https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/NSCIB-2200035-01-CRv1.pdf>`__"
+msgid "``RSA-PKCS-OAEP``"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:150
-msgid "`Security Target <https://commoncriteriaportal.org/files/epfiles/NSCIB-CC-98209_5-STLite.pdf>`__"
+msgid "decrypt"
 msgstr ""
 
-#: ../../source/components/nitrokeys/hsm/faq.rst:151
-msgid "`Java Card System Protection Profile Open Configuration, Version 3.0 <https://commoncriteriaportal.org/files/ppfiles/ANSSI-CC-profil_PP-2010-03en.pdf>`__)"
+#: ../../source/components/nitrokeys/hsm/faq.rst:153
+msgid "``ECDSA-KEY-PAIR-GEN``"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:155
-msgid "First, `set up`_ your Nitrokey HSM to use key backup and restore. Then use Smart Card Shell for importing. If your key is stored in a Java key store you can use `NitroKeyWrapper`_  instead."
+#: ../../source/components/nitrokeys/hsm/faq.rst:159
+#: ../../source/components/nitrokeys/hsm/faq.rst:163
+msgid "192-521"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:157
+msgid "``ECDSA``, ``ECDSA-SHA1/224/256/384/512``"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:160
+msgid "Card (``ECDSA-SHA*``: hash on host)"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:161
-msgid "An approach to secure keys for Hashicorp Vault/Bank-Vault on a Nitrokey HSM can be found at `banzaicloud.com`_."
+msgid "``ECDH1-DERIVE``, ``ECDH1-COFACTOR-DERIVE``"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:162
+msgid "key agreement"
 msgstr ""
 
 #: ../../source/components/nitrokeys/hsm/faq.rst:165
+msgid "``SHA-1``, ``SHA-224``/``256``/``384``/``512``, ``MD5``, ``RIPEMD160``, ``GOSTR3411``"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:166
+msgid "digest"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:167
+msgid "n/a"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:168
+msgid "Host"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:172
+msgid "Nitrokey HSM can be used with `Botan`_ and `TokenTools`_ by using OpenSC as a PKCS#11 driver."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:174
+msgid "OpenSSL can't use Nitrokey HSM's RNG directly because engine-pkcs11 doesn't contain a mapping for OpenSSL to C_GenerateRandom."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:178
+msgid "Nitrokey HSM uses the True Random Number Generator of JCOP 2.4.1r3 which has a quality of DRNG.2 (according to `AIS 31`_ of the German Federal Office for Information Security, BSI)."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:183
+msgid "OpenSC: Comprehensive instructions exist for OpenSC framework. There is nitrotool as a more comfortable frontend to OpenSC."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:186
+msgid "Embedded Systems: For systems with minimal memory footprint a read/only PKCS#11 module is provided by the sc-hsm-embedded project.  This PKCS#11 module is useful for deployments where key generation at the user's workplace is not required. The PKCS#11 module also supports major electronic signature cards available in the German market."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:192
+msgid "OpenSCDP: The SmartCard-HSM is fully integrated with OpenSCDP, the open smart card development platform. See the public support scripts for details. To import existing keys you can use its SCSH or NitroKeyWrapper."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:200
+msgid "The security controller (NXP JCOP 4) is Common Criteria EAL 6+ certified up to the OS level."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:202
+msgid "`Certification Report <https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/NSCIB-CC-2300172-01%20CR.pdf>`__"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:203
+msgid "`Security Target <https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/NSCIB-CC-2300172-01-ST%20Lite_v4.14.pdf>`__"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:205
+msgid "The older security controller (NXP JCOP 3 P60) used in older Nitrokey HSM 2 is Common Criteria EAL 5+ certified up to the OS level."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:207
+msgid "`Certificate <https://commoncriteriaportal.org/files/epfiles/NSCIB-certificate%2021-98209.pdf>`__"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:208
+msgid "`Certification Report <https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/NSCIB-2200035-01-CRv1.pdf>`__"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:209
+msgid "`Security Target <https://commoncriteriaportal.org/files/epfiles/NSCIB-CC-98209_5-STLite.pdf>`__"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:210
+msgid "`Java Card System Protection Profile Open Configuration, Version 3.0 <https://commoncriteriaportal.org/files/ppfiles/ANSSI-CC-profil_PP-2010-03en.pdf>`__)"
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:214
+msgid "First, `set up`_ your Nitrokey HSM to use key backup and restore. Then use Smart Card Shell for importing. If your key is stored in a Java key store you can use `NitroKeyWrapper`_  instead."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:220
+msgid "An approach to secure keys for Hashicorp Vault/Bank-Vault on a Nitrokey HSM can be found at `banzaicloud.com`_."
+msgstr ""
+
+#: ../../source/components/nitrokeys/hsm/faq.rst:224
 msgid "J.v.d.Bosch wrote a simple, free python `program`_ to secure the private key of a Bitcoin wallet in a HSM. `Tezos`_ has been `reported`_ to work with Nitrokey HSM."
 msgstr ""
 
